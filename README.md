@@ -7,11 +7,11 @@
 
 <p align="center"><a href="https://devin-local-print-queue.vercel.app/"><b>Visit Devin Local</b></a> · <a href="https://luma.com/wn0h6ffm">Event listing</a></p>
 
-![The running Devin Local public landing page](docs/readme/overview.jpg)
+![The London event recap card on the running Devin Local site](docs/readme/overview.jpg)
 
 ## ▍The demo
 
-![The public landing page animation and event details](docs/readme/demo.gif)
+![Scrolling from the public event card through the London recap](docs/readme/demo.gif)
 
 The clip shows the public landing page, not an authenticated submission or vote.
 
